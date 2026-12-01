@@ -54,5 +54,8 @@
     <ClCompile Include="salon.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="cinema.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
